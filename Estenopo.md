@@ -1,0 +1,9 @@
+El estenopo es la parte de la cámara que dependiendo de su calidad se define la propia de las imágenes que seremos capaces de obtener. Este simplemente consiste en un agujero normalmente bastante pequeño realizado en una chapa fina. Su tamaño se debe a que con el conseguimos que aproximadamente sólo pase un haz de luz de cada dirección enfocando la imagen exterior. Si es muy grande desembocará la imagen porque pasará demasiada luz y si es muy pequeño la luz difractará dando como resultado una imagen desenfocada.
+
+Para el cálculo de las dimensiones de nuestro estenopo y con ello el número f que definirá a nuestra cámara (número utilizado para el cálculo de la exposición) se utilizan una simples ecuaciones que cualquier calculadora es capaz de realizar, ambos dependen de la distancia focal, la cual es la distancia a la que se enfocará la imagen respecto a nuestro estenopo (distf es la distancia que hay entre el material fotosensible o sensor donde se capturará la imagen y el estenopo).
+
+d=√(0.0016*distf) siendo "d" el diámetro del estenopo.
+
+f= d/distf siendo f nuestro número f.
+
+Para la fabricación del estenopo podemos utilizar varios métodos y en internet siempre podemos encontrar alternativas o ingeniarlas nosotros. El proceso que yo utilizo consiste en apretar una aguja contra una lamina de aluminio (normalmente el recorte de una lata de refresco) e intentar sin perforar la misma chapa abollarla, después por el otro lado con una lima fina lijar hasta que esté prácticamente plano y cambiar de lado. Así repetiríamos el proceso hasta que vemos que se filtra un poco de luz, una vez hecho esto podemos seguir repitiendo hasta conseguir el tamaño adecuado. La precisión asegura una calidad decente de imagen, pero la falta de precisión no implica un desastre total.
